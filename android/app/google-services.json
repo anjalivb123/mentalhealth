@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "962047858877",
+    "project_id": "project2-1baca",
+    "storage_bucket": "project2-1baca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962047858877:android:97fa609add1b6f9502ffd4",
+        "android_client_info": {
+          "package_name": "com.example.authentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-zPkMFfjsJeCJVupUc91aOCb7pAFBJxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
